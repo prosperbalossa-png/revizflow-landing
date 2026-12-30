@@ -18,3 +18,7 @@ desktop.ini
 .env
 .env.*
 *.log
+
+# Outils et skills locales de l'agent (ne pas publier)
+.agents/
+skills-lock.json
